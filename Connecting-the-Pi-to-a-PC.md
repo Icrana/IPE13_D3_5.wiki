@@ -9,4 +9,5 @@ Try not to cry. Cry a lot.
 3. power the pi, connect it via network cable to your PC
 4. enter the pi via installed PuTTY: IP-Adresse: 192.167.137.5
 5. Enter username and password
+
 You're finished!:)
