@@ -1,0 +1,1 @@
+Http-Binding: https://github.com/openhab/openhab/wiki/Http-Binding
